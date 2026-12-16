@@ -1,0 +1,76 @@
+# Rime dictionary
+#
+# 使用 CC0-1.0 许可证
+#
+
+---
+name: monggol_qudum
+version: '`0.1.210405'
+sort: original
+...
+
+ᠠ	a
+ᠡ	e
+ᠢ	i
+ᠣ	o
+ᠥ	O
+ᠤ	u
+ᠦ	U
+ᠧ	E
+
+ᠪ	b
+ᠫ	p
+ᠹ	f
+ᠸ	w
+ᠨ	n
+ᠩ	ng
+ᠬ	q
+ᠭ	g
+ᠮ	m
+ᠯ	l
+ᠲ	t
+ᠳ	d
+ᠶ	y
+ᠷ	r
+ᠰ	s
+ᠱ	x
+ᠵ	j
+ᠴ	c
+ᠺ	k
+ᠻ	K
+ᠾ	h
+ᠼ	ts
+ᠽ	z
+
+ᠿ	zr
+ᡀ	lh
+ᡁ	zh
+ᡂ	ch
+
+᠑	1
+᠒	2
+᠓	3
+᠔	4
+᠕	5
+᠖	6
+᠗	7
+᠘	8
+᠙	9
+᠐	0
+᠊	_
+
+᠋	v1
+᠌	v2
+᠍	v3
+᠏	v4
+# MVS, Mongolian Vowel Separator
+᠎	X
+# ZWJN non-joiner
+‌	N
+
+᠂	,
+᠃	.
+᠀	*
+᠄	:
+᠅	$
+᠁	……

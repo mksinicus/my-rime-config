@@ -1,0 +1,46 @@
+# Rime schema
+# encoding: utf-8
+
+schema:
+  schema_id: monggol_qudum
+  name: 传统蒙古文
+  version: '1.0.260415'
+  author: 
+    - Kaeso （https://github.com/Qayisoqho）
+  description: |
+    胡都木（传统）蒙古文
+
+engine:
+  processors:
+    - ascii_composer
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  segmentors:
+    - ascii_segmentor
+    - abc_segmentor
+    - punct_segmentor
+    - fallback_segmentor
+  translators:
+    - punct_translator
+    - table_translator
+
+menu:
+  page_size: 9
+
+
+speller:
+  alphabet: "qwertyuiopasdfghjklzxcvbnmEKOUXN,.:……*$1234567890_"
+  auto_select: true
+
+translator:
+  dictionary: monggol_qudum
+  enable_sentence: false
+  enable_user_dict: false
+  comment_format:
+    - xform/^~//
+
+key_binder:
+  #import_preset: default

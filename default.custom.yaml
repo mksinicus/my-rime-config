@@ -6,7 +6,7 @@ patch:
   - schema: ipa_yunlong_old
   - schema: devanagari
   - schema: ancient_egyptian_translit
-  - schema: jyut6ping3
+  - schema: jyut6ping3_ipa
   - schema: greek
   - schema: tupa
   - schema: kyril_international
@@ -21,6 +21,7 @@ patch:
   - schema: greek_polytonic
   - schema: occidental
   - schema: tibetan
+  - schema: monggol_qudum
   "switcher/hotkeys":
   - "Control+grave"
   "menu/page_size": 9
