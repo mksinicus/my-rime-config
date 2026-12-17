@@ -1,1 +1,30 @@
 # My Rime Config
+
+Rime 输入法的用户配置，用于跨设备同步。本地定制放在这里，按 Rime 规则覆盖系统共享数据目录中的同名文件。
+
+## 内容
+
+- `default.custom.yaml`：本地配置补丁（方案列表、快捷键、`page_size` 等）。
+- `<id>.schema.yaml` / `<id>.dict.yaml`：自建或改过的方案与词库，如 `toned_zhupin`、`greek_polytonic`、`monggol_qudum`。
+- `terra_pinyin.extended.dict.yaml`：terra_pinyin 的自定义词库，新词条加在这里。
+- `terra_pinyin.custom.dict.yaml`：被 `terra_pinyin.extended` 导入的补充词表。
+- `opencc/`：自定义 OpenCC 文件。
+- `u.nu`：提交并推送仓库的 git helper。
+
+与系统版逐字节相同的上游文件不入库，Rime 会直接读系统副本；与系统版不同的上游文件（如 `terra_pinyin.dict.yaml`、`symbols.yaml`）保留在仓库。
+
+## 词条格式
+
+词典文件每行 `词<TAB>拼音`：字与拼音之间是制表符，音节之间用空格，声调数字紧跟音节，如 `湮\tyan1`。新词条写在文件 `...` 之后。
+
+## 不入库
+
+`build/`、`*.userdb`、`installation.yaml`、`user.yaml`、`*.bak` 和临时文件，见 `.gitignore`。
+
+## 部署
+
+Linux 上用 `rime_deployer --build <用户配置目录> <共享数据目录>` 重新构建，改动才会生效；其他平台按各自输入法前端的方式部署。
+
+## Git
+
+提交信息描述实际改动即可；推送前确认远程。

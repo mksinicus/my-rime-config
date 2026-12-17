@@ -1,4 +1,12 @@
 *.userdb
 sync/
 build/
+installation.yaml
+user.yaml
+*.bak
+*.tmp
+*~
+*.swp
+.DS_Store
+Thumbs.db
 # opencc/

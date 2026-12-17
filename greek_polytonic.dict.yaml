@@ -69,6 +69,13 @@ sort: original
 Ῑ	Ii
 ῡ	uu
 Ῡ	Uu
+## macron & acute
+ᾱ́	aa'
+Ᾱ́	Aa'
+ῑ́	ii'
+Ῑ́	Ii'
+ῡ́	uu'
+Ῡ́	Uu'
 ### breve
 ᾰ	a<
 Ᾰ	A<
@@ -76,6 +83,13 @@ sort: original
 Ῐ	I<
 ῠ	u<
 Ῠ	U<
+## breve & acute
+ᾰ́	a<'
+Ᾰ́	A<'
+ῐ́	i<'
+Ῐ́	I<'
+ῠ́	u<'
+Ῠ́	U<'
 ### grave
 ὰ	a`
 Ὰ	A`
@@ -178,6 +192,13 @@ sort: original
 ᾞ	Qeey>
 ᾦ	qooy>
 ᾮ	Qooy>
+# smooth breathing & iota subscript
+ᾀ	qay
+ᾈ	Qay
+ᾐ	qeey
+ᾘ	Qeey
+ᾠ	qooy
+ᾨ	Qooy
 ### rough breathing
 ἁ	ha
 Ἁ	Ha
@@ -255,6 +276,13 @@ sort: original
 ᾟ	Heey>
 ᾧ	hooy>
 ᾯ	Hooy>
+# rough breathing & iota subscript
+ᾁ	hay
+ᾉ	Hay
+ᾑ	heey
+ᾙ	Heey
+ᾡ	hooy
+ᾩ	Hooy
 ### diaeresis
 ΐ	i"'
 ῒ	i"`
@@ -356,19 +384,61 @@ sort: original
 Ῥ	Hr
 ῥ	rh
 Ῥ	Rh
-### extension
-ϐ	=b
-ϰ	=k
-ϕ	=ph
-ϕ	=f
-ϝ	=w
-Ϝ	=W
-ϛ	=st
-Ϛ	=St
-ϟ	=kw
-Ϟ	=Kw
-ϡ	=ts
-Ϡ	=Ts
+### variants
+## digamma
+ϝ	w
+Ϝ	W
+## beta
+ϐ	vb
+## kappa
+ϰ	vk
+## phi
+ϕ	vph
+ϕ	vf
+## theta
+ϑ	vth
+ϴ	vTh
+## pi
+ϖ	vp
+## rho
+ϱ	vr
+ϼ	vrs
+## epsilon
+ϵ	ve
+## sigma
+ϲ	vs
+Ϲ	vS
+## yot
+ϳ	vy
+Ϳ	vY
+## kai
+ϗ	vkai
+Ϗ	vKai
+## stigma
+ϛ	vst
+Ϛ	vSt
+## koppa
+ϟ	vkw
+Ϟ	vKw
+Ϙ	vq
+ϙ	vQ
+## sampi
+ϡ	vts
+Ϡ	vTs
+Ͳ	vtsa
+ͳ	vTsa
+## heta
+Ͱ	vh
+ͱ	vH
+## pamphylian digamma
+Ͷ	vw
+ͷ	vW
+## san
+Ϻ	vsan
+ϻ	vSan
+## sho
+Ϸ	vsh
+ϸ	vSh
 
 #### diacritic
 ι	\y
@@ -388,7 +458,7 @@ sort: original
 ΅	\"'
 `	\`
 ´	\'
-῾	rh
+῾	\h
 ᾽	\q
 ⁻	\-
 ˘	\q
@@ -402,8 +472,13 @@ sort: original
 ͅ	\y
 ̄	\-
 ̆	\q
+# editorial
+†	\d
+‡	\dd
+⁂	\ast
 # punctuations
 «	<
 ‹	<
 »	>
 ›	>
+

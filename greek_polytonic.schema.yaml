@@ -14,7 +14,8 @@ schema:
     输入先照顾音段内容，再补充超音段内容，故附加符号（主要是声调符号）输入在下加iota之后
     h/H 前导为粗气符，q/Q 前导为柔气符
     短音符号 <
-    = 前导可以输入废弃或异体字母
+    v 前导可以输入变体与古字母
+    \ 前导为独立编辑符号
 
     鸣谢：
     - polyhedron 的 rime-greek (https://github.com/biopolyhedron/rime-greek)
@@ -50,8 +51,8 @@ engine:
 #   alternative_select_keys: "123456789"
 
 speller:
-  alphabet: "abcdefghiklmnopqrstuvwxyzABCDEFGHIKLMNOPQRSTUVWXZ`\\/<>-=',^\""
-  initials: "abcdefghiklmnopqrstuvwxyzABCDEFGHIKLMNOPQRSTUVWXZ\\/<>="
+  alphabet: "abcdefghiklmnopqrstuvwxyzABCDEFGHIKLMNOPQRSTUVWXZ`\\/<>-',^\""
+  initials: "abcdefghiklmnopqrstuvwxyzABCDEFGHIKLMNOPQRSTUVWXZ\\/<>"
   delimiter: ''
   algebra:
     # - derive/^[`[]=]?([AEIOURaeiour])[-y/\^:v]*$/$1/
@@ -73,3 +74,4 @@ punctuator:
 
 #key_binder:
 #  import_preset: default
+
