@@ -1,0 +1,7 @@
+# Rime schema
+# encoding: utf-8
+
+patch:
+  # 關閉「`」鍵的筆畫反查
+  "recognizer/patterns/reverse_lookup":
+  menu/page_size: 5

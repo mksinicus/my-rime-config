@@ -5,6 +5,7 @@ Rime 输入法的用户配置，用于跨设备同步。本地定制放在这里
 ## 内容
 
 - `default.custom.yaml`：本地配置补丁（方案列表、快捷键、`page_size` 等）。
+- `*.custom.yaml`：方案补丁（如 `terra_pinyin.custom.yaml`），用 `patch:` 覆盖上游 schema 的设置（关闭反查、`menu/page_size` 等），上游 schema 本身保持原样。
 - `<id>.schema.yaml` / `<id>.dict.yaml`：自建或改过的方案与词库，如 `toned_zhupin`、`greek_polytonic`、`monggol_qudum`。
 - `terra_pinyin.extended.dict.yaml`：terra_pinyin 的自定义词库，新词条加在这里。
 - `terra_pinyin.custom.dict.yaml`：被 `terra_pinyin.extended` 导入的补充词表。
