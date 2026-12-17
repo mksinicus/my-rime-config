@@ -9,7 +9,7 @@ Rime 输入法的用户配置，用于跨设备同步。本地定制放在这里
 - `<id>.schema.yaml` / `<id>.dict.yaml`：自建或改过的方案与词库，如 `toned_zhupin`、`greek_polytonic`、`monggol_qudum`。
 - `terra_pinyin.extended.dict.yaml`：terra_pinyin 的自定义词库，新词条加在这里。
 - `terra_pinyin.custom.dict.yaml`：被 `terra_pinyin.extended` 导入的补充词表。
-- `opencc/`：自定义 OpenCC 文件。
+- `opencc/`：自定义 OpenCC 文件。含 `TSPhrases.ocd2`、`TSCharacters.ocd2`（跨平台副本，避免 Windows 等平台找不到系统 OpenCC 词典而加载 `t2s.json` 失败）。
 - `u.nu`：提交并推送仓库的 git helper。
 
 与系统版逐字节相同的上游文件不入库，Rime 会直接读系统副本；与系统版不同的上游文件（如 `terra_pinyin.dict.yaml`、`symbols.yaml`）保留在仓库。
@@ -24,7 +24,11 @@ Rime 输入法的用户配置，用于跨设备同步。本地定制放在这里
 
 ## 部署
 
-Linux 上用 `rime_deployer --build <用户配置目录> <共享数据目录>` 重新构建，改动才会生效；其他平台按各自输入法前端的方式部署。
+Linux 上用 `rime_deployer --build <用户配置目录> <共享数据目录>` 重新构建，改动才会生效。
+
+Windows（小狼毫）上用 `WeaselDeployer.exe /deploy`。
+
+其他平台按各自输入法前端的方式部署。
 
 ## Git
 
