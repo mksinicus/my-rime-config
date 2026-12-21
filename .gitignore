@@ -9,4 +9,5 @@ user.yaml
 *.swp
 .DS_Store
 Thumbs.db
+weasel.custom.yaml
 # opencc/
