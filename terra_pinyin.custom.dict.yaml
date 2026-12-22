@@ -7,18 +7,15 @@ name: terra_pinyin.custom
 version: "2024-01-04"
 sort: by_weight
 use_preset_vocabulary: true
+import_tables:
+  - terra_pinyin.dalu
 ...
 
-褪	tui4
-沓	da2
 疋	shu1
 回籠覺	hui2 long2 jiao4
-覺	jiao4
 丼	dong1
 覺	jiao4
 補覺	bu3 jiao4
 柏	bo2
-呱	gua1
 史濛輝	shi3 meng2 hui1
-湮	yan1
-湮滅	yan1 mie4
+褪黑素	tui4 hei1 su4
