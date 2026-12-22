@@ -1,0 +1,7 @@
+# Rime schema
+# encoding: utf-8
+
+patch:
+  "translator/dictionary": terra_pinyin.extended
+  "switches/@2/reset": 1
+  menu/page_size: 5

@@ -5,3 +5,5 @@ patch:
   # 關閉「`」鍵的筆畫反查
   "recognizer/patterns/reverse_lookup":
   menu/page_size: 5
+  "translator/dictionary": terra_pinyin.extended
+  "switches/@2/reset": 1

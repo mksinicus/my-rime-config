@@ -1,0 +1,6 @@
+# Rime schema
+# encoding: utf-8
+
+patch:
+  "switches/@2/reset": 3
+  menu/page_size: 5
