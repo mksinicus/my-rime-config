@@ -1,7 +1,8 @@
 patch:
   # schema_list/+:
   schema_list:
-  - schema: toned_zhupin
+  - schema: zhupin
+  - schema: zhupin_toneless
   - schema: terra_pinyin
   - schema: ipa_yunlong_old
   - schema: devanagari

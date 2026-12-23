@@ -5,3 +5,5 @@ patch:
   "translator/dictionary": terra_pinyin.extended
   "switches/@2/reset": 1
   menu/page_size: 5
+  translator/preedit_format:
+    __include: zhupin.schema.yaml:/preedit_formats/romatzyh
